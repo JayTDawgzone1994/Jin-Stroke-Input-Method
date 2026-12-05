@@ -2,7 +2,7 @@
 
 以 C++20 開發的 Windows 繁體中文筆畫輸入法，透過 Text Services Framework（TSF）整合到系統輸入法。用五類筆畫查字，也可選擇連續組字或逐字聯想；詞庫與個人學習都在本機運作。
 
-目前正式版本 **0.9.0**；`develop` 的 **0.10.1 本機測試版** 包含共用設定修正、Shift 中英文模式與模式圖示深淺色修正。正式發布的版本與安裝包請見 [GitHub Releases](https://github.com/JayTDawgzone1994/Jin-Stroke-Input-Method/releases)。主要在 Windows 11 x64 驗證，特殊應用程式與遊戲的相容性仍需持續測試。
+目前正式版本 **0.10.1**，包含共用設定修正、Shift 中英文模式與模式圖示深淺色修正。版本說明與安裝包請見 [GitHub Releases](https://github.com/JayTDawgzone1994/Jin-Stroke-Input-Method/releases)。主要在 Windows 11 x64 驗證，特殊應用程式與遊戲的相容性仍需持續測試。
 
 ## 安裝與更新
 
@@ -31,7 +31,7 @@
 
 按住 `Shift` 暫時輸入英文，大小寫依 `Caps Lock`，宿主組合快捷鍵維持原功能。候選選字預設為 `1～9`，可在設定反轉為 `9～1`。
 
-`develop` 已加入單按 Shift 切換中英文、右下角「中／英」按鈕及中英混合草稿；兩架構各 24 項自動測試通過，並已在本機安裝 0.10.0，以原生 TSF RichEdit 驗證混合底線、中文改選及 Shift 組合操作；使用者已確認「中 劃／英 劃」。先前正式安裝包尚不包含。規格與驗證範圍見 [中英文模式](docs/input-mode.md)。
+單按 Shift 切換中英文，右下角顯示「中 劃／英 劃」，模式文字跟隨 Windows 系統深淺色。連續模式支援中英混合草稿，切換模式只清除未完成筆畫，保留中文供回頭改選。常駐英文模式的大小寫由 Shift 與 Caps Lock 共同決定。規格與驗證範圍見 [中英文模式](docs/input-mode.md)。
 
 ## 輸入模式
 
